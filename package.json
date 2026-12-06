@@ -1,0 +1,26 @@
+{
+  "name": "companion-surface-farming-simulator-beacon",
+  "version": "1.0.0",
+  "description": "Farming Simulator USB beacon surface for Bitfocus Companion and Satellite",
+  "type": "module",
+  "main": "main.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sam-D03/companion-surface-farming-simulator-beacon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sam-D03/companion-surface-farming-simulator-beacon/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "companion-surface-build"
+  },
+  "dependencies": {
+    "node-hid": "3.4.0"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "3.2.0",
+    "@companion-surface/base": "1.4.0"
+  }
+}

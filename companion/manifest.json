@@ -1,0 +1,21 @@
+{
+  "type": "surface",
+  "id": "farming-simulator-beacon",
+  "name": "Farming Simulator Beacon Light",
+  "shortname": "farming-simulator-beacon",
+  "description": "Drives the USB beacon from two Companion button background colours",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/Sam-D03/companion-surface-farming-simulator-beacon.git",
+  "bugs": "https://github.com/Sam-D03/companion-surface-farming-simulator-beacon/issues",
+  "maintainers": [{ "name": "Sam-D03", "github": "Sam-D03" }],
+  "runtime": {
+    "type": "node26",
+    "apiVersion": "1.4.0",
+    "entrypoint": "../main.js",
+    "api": "nodejs-ipc"
+  },
+  "keywords": ["beacon", "farming simulator", "light"],
+  "products": ["Farming Simulator Beacon Light"],
+  "usbIds": [{ "vendorId": 13325, "productIds": [5904] }]
+}
